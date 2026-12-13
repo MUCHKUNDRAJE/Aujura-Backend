@@ -1,4 +1,4 @@
-Aujura Backend
+#Aujura Backend
 
 A Java REST API for user and role management and for importing and querying health form records. The application uses Spring Boot, Spring Web, Spring Security, Spring Data JPA, MySQL, and OpenCSV.
 
